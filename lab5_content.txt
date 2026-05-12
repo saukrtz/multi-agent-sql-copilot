@@ -1,0 +1,29 @@
+Lab 5 – Multi-Agent SQL Pipeline using CrewAI
+Objective
+Build collaborative SQL agents.
+Agents
+SQL Generator Agent
+Creates SQL
+Reviewer Agent
+Optimises SQL
+Execution Agent
+Runs queries
+Install CrewAI
+pip install crewai
+Step 1 – Create Agents
+from crewai import Agent
+
+sql_agent = Agent(
+    role="SQL Generator",
+    goal="Generate SQL queries"
+)
+Step 2 – Create Crew
+from crewai import Crew
+
+crew = Crew(
+    agents=[sql_agent]
+)
+Exercises
+Add validation agent 
+Add governance checks 
+Add retry mechanism

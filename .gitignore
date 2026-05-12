@@ -1,0 +1,82 @@
+# Multi-Agent SQL Pipeline - Git Ignore
+# Security-first approach to prevent credential leaks
+
+# Environment Variables & Secrets
+.env
+.env.local
+.env.*.local
+*.env
+credentials.json
+secrets.yaml
+secrets.yml
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environments
+venv/
+ENV/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Database Files
+*.db
+*.sqlite
+*.sqlite3
+/data/*.db
+/data/*.sqlite
+
+# Logs
+logs/
+*.log
+*.logs
+log/
+
+# Test Coverage
+htmlcov/
+.coverage
+.pytest_cache/
+.tox/
+
+# Output Files
+output/
+results/
+temp/
+
+# Archive Files (keep archive.md, ignore large files)
+*.archive
+*.backup
+*.bak
+
+# API Keys and Tokens
+*api_key*
+*apikey*
+*token*
+*secret*
